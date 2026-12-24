@@ -6,3 +6,4 @@
 | --- | --- | --- |
 | Dify | [导入 cURL 后，为什么下一页的参数不见了？](dify/curl-query.md) | [#48929](https://github.com/langgenius/dify/pull/48929) |
 | RAGFlow | [没改前端，为什么会报前端许可证错误？](ragflow/ci-license-check.md) | [#23905](https://github.com/infiniflow/ragflow/pull/23905)、[#23906](https://github.com/infiniflow/ragflow/pull/23906) |
+| Dify | [分段时怎样保住 Markdown 开头的符号？](dify/markdown-boundaries.md) | [#48928](https://github.com/langgenius/dify/pull/48928) |
