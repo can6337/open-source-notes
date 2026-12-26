@@ -8,3 +8,4 @@
 | RAGFlow | [没改前端，为什么会报前端许可证错误？](ragflow/ci-license-check.md) | [#23905](https://github.com/infiniflow/ragflow/pull/23905)、[#23906](https://github.com/infiniflow/ragflow/pull/23906) |
 | Dify | [分段时怎样保住 Markdown 开头的符号？](dify/markdown-boundaries.md) | [#48928](https://github.com/langgenius/dify/pull/48928) |
 | RAGFlow | [文档状态是 FAILED，Python SDK 为什么读不到错误详情？](ragflow/sdk-ingestion-event.md) | [#23905](https://github.com/infiniflow/ragflow/pull/23905) |
+| Dify | [同一个节点执行，为什么会多出一条历史记录？](dify/workflow-insert-race.md) | [#48930](https://github.com/langgenius/dify/pull/48930) |
